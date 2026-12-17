@@ -11,7 +11,8 @@
     "content_scripts": [
         {
             "matches": ["*://twitter.com/*", "*://x.com/*"],
-            "js": ["auto-fxtwitter.js"]
+            "js": ["clipboard-hook.js", "auto-fxtwitter.js"],
+            "run_at": "document_start"
         }
     ],
     "browser_action": {

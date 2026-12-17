@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 
     enabled.addEventListener("change", savePreferences);
-    replaceDomain.addEventListener("", savePreferences);
+    replaceDomain.addEventListener("change", savePreferences);
     removeParams.addEventListener("change", savePreferences);
 });
 
